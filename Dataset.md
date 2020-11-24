@@ -11,3 +11,8 @@ cat
 dog
 car
 ```
+
+
+<p align="right">
+    <a href="../wiki/Video-Classification">Next page</a>
+</p>
