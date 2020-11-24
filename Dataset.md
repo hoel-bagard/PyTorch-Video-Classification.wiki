@@ -17,7 +17,8 @@ It is created using the `label_video.py` script.
 Each entry contains a path to a video and a list of the time stamps. Each time stamp corresponds to a frame where the class changes from classX to "not_visible"
 
 Example:
-```{
+```
+{
     "entries": [
         {
             "file_path": "class1/subfolder1/video-0.mp4",
